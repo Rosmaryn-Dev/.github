@@ -34,7 +34,7 @@ Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, on Rosm
 
 Explore the datasets online: **[rosmaryn-dev.github.io/rosmaryn-open-data](https://rosmaryn-dev.github.io/rosmaryn-open-data/)**
 
-Interactive notebook: **[Human Design type by birth year, checked on real births](https://observablehq.com/@batoddos/ton-type-human-design-depend-de-ton-annee-de-naissance)** (Observable, in French)
+Interactive notebook: **[Human Design type by birth year, checked on real births](https://observablehq.com/@batoddos/human-design-type)** (Observable · [version française](https://observablehq.com/@batoddos/ton-type-human-design-depend-de-ton-annee-de-naissance))
 
 | Dataset | Where |
 |---|---|
