@@ -25,6 +25,11 @@ Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, on Rosm
 - [Rosmaryn Night and Day](https://marketplace.visualstudio.com/items?itemName=rosmaryn.rosmaryn-themes) for Visual Studio Code: navy and gold by night, paper and ink by day ([source](https://github.com/Rosmaryn-Dev/vscode-rosmaryn)).
 - [Rosmaryn](https://github.com/Rosmaryn-Dev/obsidian-rosmaryn) for Obsidian, in dark and light modes.
 
+## Open font and icons
+
+- [Rosmaryn Esoteric](https://github.com/Rosmaryn-Dev/rosmaryn-esoteric-font), an open font (OFL) of zodiac, planet, aspect and Yijing symbols: on [Fontsource](https://fontsource.org/fonts/rosmaryn-esoteric) and [Typst Universe](https://typst.app/universe/package/rosmaryn-esoteric).
+- [Esoteric icons](https://github.com/Rosmaryn-Dev/esoteric-icons), 64 open SVG icons for astrology, alchemy and the I Ching, also on [Iconify](https://icon-sets.iconify.design/esoteric/).
+
 ## Open data
 
 Explore the datasets online: **[rosmaryn-dev.github.io/rosmaryn-open-data](https://rosmaryn-dev.github.io/rosmaryn-open-data/)**
