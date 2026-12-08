@@ -34,6 +34,8 @@ Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, on Rosm
 
 Explore the datasets online: **[rosmaryn-dev.github.io/rosmaryn-open-data](https://rosmaryn-dev.github.io/rosmaryn-open-data/)**
 
+Interactive notebook: **[Human Design type by birth year, checked on real births](https://observablehq.com/@batoddos/ton-type-human-design-depend-de-ton-annee-de-naissance)** (Observable, in French)
+
 | Dataset | Where |
 |---|---|
 | Public domain esoteric books (3,296 records, 33 languages, 42 subjects) | [data.gouv.fr](https://www.data.gouv.fr/datasets/rosmaryn-library-ouvrages-esoteriques-du-domaine-public-et-articles-en-libre-acces) · [Hugging Face](https://huggingface.co/datasets/Rosmaryn/esoteric-public-domain-books) · [Harvard Dataverse](https://doi.org/10.7910/DVN/5OD5DT) · [GitHub](https://github.com/Rosmaryn-Dev/rosmaryn-open-data) |
