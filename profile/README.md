@@ -9,7 +9,7 @@
 
 Rosmaryn is a holistic self-knowledge platform that brings together Human Design, astrology and numerology. It offers free calculators, an encyclopedia, software for practitioners, online courses and a library of esoteric books, in French, English, German, Spanish, Italian and Brazilian Portuguese.
 
-Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, directly in the visitor's browser: the birth date is not sent to a third party.
+Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, on Rosmaryn's own servers: the birth date is never sent to a third party.
 
 ## Rosmaryn websites
 
