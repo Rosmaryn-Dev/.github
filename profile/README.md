@@ -20,6 +20,11 @@ Charts are computed by Rosmaryn's own engine, from NASA JPL ephemerides, on Rosm
 | [Rosmaryn Academy](https://academy.rosmaryn.app/) | Online courses in Human Design and astrology |
 | [Rosmaryn Library](https://library.rosmaryn.app/) | A bookshop and library of esotericism, from new titles to public domain books |
 
+## Color themes
+
+- [Rosmaryn Night and Day](https://marketplace.visualstudio.com/items?itemName=rosmaryn.rosmaryn-themes) for Visual Studio Code: navy and gold by night, paper and ink by day ([source](https://github.com/Rosmaryn-Dev/vscode-rosmaryn)).
+- [Rosmaryn](https://github.com/Rosmaryn-Dev/obsidian-rosmaryn) for Obsidian, in dark and light modes.
+
 ## Open data
 
 Explore the datasets online: **[rosmaryn-dev.github.io/rosmaryn-open-data](https://rosmaryn-dev.github.io/rosmaryn-open-data/)**
